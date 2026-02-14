@@ -1,0 +1,10 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <rect x="60" y="60" width="280" height="180" stroke="#0EA5E9" stroke-width="2"/>
+  <line x1="60" y1="120" x2="340" y2="120" stroke="#334155" stroke-width="2"/>
+  <circle cx="100" cy="90" r="15" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="150" cy="90" r="15" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="200" cy="90" r="15" stroke="#0F172A" stroke-width="2"/>
+  <rect x="80" y="140" width="240" height="80" stroke="#94A3B8" stroke-width="1"/>
+  <text x="50" y="280" font-family="monospace" font-size="14" fill="#64748B">RELAY-PRO-MAX // WIRING</text>
+</svg>
